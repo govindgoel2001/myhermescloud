@@ -21,7 +21,7 @@ const steps = [
 const tabs = ['On your computer', 'In the cloud'] as const;
 
 export function HowItWorksSection() {
-  const [activeTab, setActiveTab] = useState(0);
+  const [activeTab, setActiveTab] = useState(1);
 
   return (
     <section
@@ -52,7 +52,7 @@ export function HowItWorksSection() {
             key={tab}
             onClick={() => setActiveTab(i)}
             className={cn(
-              'px-7 py-3 rounded-full font-medium text-[16px] transition-all cursor-pointer'
+              'px-7 py-3 rounded-full font-medium text-[16px] transition-all cursor-pointer flex items-center gap-2'
             )}
             style={
               activeTab === i
@@ -61,6 +61,14 @@ export function HowItWorksSection() {
             }
           >
             {tab}
+            {i === 0 && (
+              <span
+                className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full"
+                style={{ background: 'rgba(20,17,13,0.2)', color: 'rgba(20,17,13,0.6)' }}
+              >
+                Soon
+              </span>
+            )}
           </button>
         ))}
       </div>
@@ -113,20 +121,19 @@ export function HowItWorksSection() {
 
       {/* CTA button */}
       {activeTab === 0 ? (
-        <a
-          href="#download"
-          className="inline-block font-semibold transition-opacity hover:opacity-90"
+        <span
+          className="inline-block font-semibold cursor-default"
           style={{
-            background: '#14110D',
-            color: '#D4A574',
-            border: '1px solid #D4A574',
+            background: 'rgba(20,17,13,0.15)',
+            color: 'rgba(20,17,13,0.5)',
+            border: '1px solid rgba(20,17,13,0.2)',
             padding: '16px 40px',
             borderRadius: '9999px',
             fontSize: '20px',
           }}
         >
-          Download
-        </a>
+          App Coming Soon
+        </span>
       ) : (
         <a
           href="#cloud"

@@ -8,9 +8,9 @@ type Platform = {
 };
 
 const platforms: Platform[] = [
-  { name: 'macOS', Icon: Apple, status: 'live' },
-  { name: 'Windows', Icon: Monitor, status: 'live' },
-  { name: 'Mac Mini', Icon: Server, status: 'live' },
+  { name: 'macOS', Icon: Apple, status: 'coming-soon' },
+  { name: 'Windows', Icon: Monitor, status: 'coming-soon' },
+  { name: 'Mac Mini', Icon: Server, status: 'coming-soon' },
   { name: 'Linux', Icon: Terminal, status: 'coming-soon' },
   { name: 'iOS', Icon: Smartphone, status: 'coming-soon' },
   { name: 'Android', Icon: Smartphone, status: 'coming-soon' },
@@ -54,15 +54,23 @@ export function DownloadSection() {
 
         {/* Right card — Download to Local Device */}
         <div
-          className="rounded-3xl border p-8 flex flex-col gap-6"
+          className="rounded-3xl border p-8 flex flex-col gap-6 relative overflow-hidden"
           style={{ background: 'oklch(0.14 0.012 65)', borderColor: '#3A322A' }}
         >
-          <h3
-            className="font-black text-[28px] uppercase text-center"
-            style={{ color: '#ECE4D7' }}
-          >
-            DOWNLOAD TO<br />LOCAL DEVICE
-          </h3>
+          <div className="flex items-center justify-center gap-3">
+            <h3
+              className="font-black text-[28px] uppercase text-center"
+              style={{ color: '#B3A692' }}
+            >
+              DOWNLOAD TO<br />LOCAL DEVICE
+            </h3>
+            <span
+              className="text-[12px] font-bold uppercase tracking-widest px-3 py-1 rounded-full self-center whitespace-nowrap"
+              style={{ background: '#2A2318', color: '#D4A574', border: '1px solid #3A322A' }}
+            >
+              Coming Soon
+            </span>
+          </div>
           <div className="grid grid-cols-2 gap-3">
             {platforms.map((p) => (
               <div
@@ -80,13 +88,9 @@ export function DownloadSection() {
                 >
                   {p.name}
                 </span>
-                {p.status === 'live' ? (
-                  <span className="text-[13px] text-green-400">● Live</span>
-                ) : (
-                  <span className="text-[13px]" style={{ color: '#B3A692' }}>
-                    Coming Soon
-                  </span>
-                )}
+                <span className="text-[13px]" style={{ color: '#B3A692' }}>
+                  Coming Soon
+                </span>
               </div>
             ))}
           </div>

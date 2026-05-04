@@ -5,21 +5,21 @@ const features = [
     tag: 'SIMPLE INSTALLER',
     title: 'SIMPLE INSTALLER',
     description:
-      'myhermes.cloud guides you through setup step-by-step. Install, connect, and start using your assistant in minutes.',
-    image: '/images/featured-1.webp',
+      'myhermes.cloud guides you through setup step-by-step. Sign up, connect, and start using your assistant in minutes.',
+    image: '/images/featured-1-myhermes.svg',
   },
   {
     tag: 'PERSISTENT MEMORY',
     title: 'PERSISTENT MEMORY',
     description:
-      'It remembers your preferences, ongoing tasks, and important details on your Mac. The more you use it, the more it understands how you work.',
-    image: '/images/featured-2.webp',
+      'It remembers your preferences, ongoing tasks, and important details. The more you use it, the more it understands how you work.',
+    image: '/images/featured-2-myhermes.svg',
   },
   {
-    tag: 'RUNS ON YOUR LOCAL DEVICE',
-    title: 'RUNS ON YOUR LOCAL DEVICE',
+    tag: 'RUNS IN THE CLOUD',
+    title: 'RUNS IN THE CLOUD',
     description:
-      'myhermes.cloud runs on your computer. Your assistant stays close to your data for maximum privacy and full control.',
+      'myhermes.cloud lives entirely in the cloud — no install needed. Access your AI assistant from any browser, anywhere, any time.',
     image: '/images/featured-3.webp',
   },
   {
@@ -27,7 +27,7 @@ const features = [
     title: 'BROWSER CONTROL',
     description:
       'myhermes.cloud completes web tasks for you. Open websites, click through flows, fill forms, and collect information — directly from chat.',
-    image: '/images/featured-4.webp',
+    image: '/images/featured-4-myhermes.svg',
   },
   {
     tag: 'MULTIPLE AI MODELS',
@@ -41,7 +41,7 @@ const features = [
     title: 'SCHEDULE TASKS',
     description:
       'myhermes.cloud can message you first, run recurring tasks, and keep an eye on what matters. You stay ahead while it handles the routine.',
-    image: '/images/featured-6.webp',
+    image: '/images/featured-6-myhermes.svg',
   },
 ];
 

@@ -111,26 +111,24 @@ export function HeroSection() {
             Run in Cloud
           </a>
 
-          <a
-            href="#download"
+          <span
             className={cn(
               'inline-flex items-center justify-center gap-2 rounded-full',
-              'font-medium transition-all',
-              'hover:brightness-110'
+              'font-medium cursor-default'
             )}
             style={{
-              backgroundColor: '#D4A574',
-              color: '#14110D',
+              border: '1.5px solid #3A322A',
+              backgroundColor: 'transparent',
+              color: '#B3A692',
               fontSize: '20px',
               fontWeight: 500,
               padding: '18px 36px',
               minWidth: '240px',
-              transitionDuration: '0.4s',
             }}
           >
             <Download size={20} aria-hidden="true" />
-            Download App
-          </a>
+            App — Coming Soon
+          </span>
         </div>
 
         {/* Hero Image */}
