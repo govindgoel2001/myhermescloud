@@ -179,7 +179,7 @@ export function TestimonialsSection() {
         className="text-[56px] font-extrabold uppercase text-center mb-12"
         style={{ color: '#ECE4D7' }}
       >
-        ATOMIC BOT MADE IT EASIER
+        MYHERMES.CLOUD MADE IT EASIER
       </h2>
 
       <div className="[column-count:1] md:[column-count:2] lg:[column-count:3] gap-6">

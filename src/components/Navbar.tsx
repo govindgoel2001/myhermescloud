@@ -89,22 +89,22 @@ const socialLinks: SocialLink[] = [
   },
   {
     label: 'X / Twitter',
-    href: 'https://x.com/atomicbot_ai',
+    href: 'https://x.com/myhermes_cloud',
     icon: <XTwitterIcon className={iconClass} />,
   },
   {
     label: 'Facebook',
-    href: 'https://facebook.com',
+    href: 'https://facebook.com/myhermes.cloud',
     icon: <FacebookIcon className={iconClass} />,
   },
   {
     label: 'LinkedIn',
-    href: 'https://linkedin.com/company/atomicbot',
+    href: 'https://linkedin.com/company/myhermes-cloud',
     icon: <LinkedinIcon className={iconClass} />,
   },
   {
     label: 'GitHub',
-    href: 'https://github.com/AtomicBot-ai',
+    href: 'https://github.com/myhermes-cloud',
     icon: <GithubIcon className={iconClass} />,
   },
 ];

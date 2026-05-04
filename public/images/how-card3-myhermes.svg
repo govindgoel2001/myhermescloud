@@ -1,0 +1,50 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <!-- Dark background -->
+  <rect width="480" height="360" fill="#100E09"/>
+
+  <!-- App window -->
+  <rect x="30" y="20" width="420" height="320" rx="14" fill="#1A1208" stroke="#3A322A" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <rect x="30" y="20" width="420" height="44" rx="14" fill="#1E1A14"/>
+  <rect x="30" y="48" width="420" height="16" fill="#1E1A14"/>
+  <circle cx="57" cy="42" r="6" fill="#3A322A"/>
+  <circle cx="77" cy="42" r="6" fill="#3A322A"/>
+  <circle cx="97" cy="42" r="6" fill="#3A322A"/>
+  <text x="240" y="47" text-anchor="middle" fill="#B3A692" font-size="12">myhermes.cloud</text>
+
+  <!-- Divider -->
+  <line x1="30" y1="64" x2="450" y2="64" stroke="#3A322A" stroke-width="1"/>
+
+  <!-- User message bubble (right) -->
+  <rect x="275" y="82" width="155" height="40" rx="20" fill="#2A2318"/>
+  <text x="352" y="107" text-anchor="middle" fill="#B3A692" font-size="12">What can you do?</text>
+
+  <!-- AI avatar circle -->
+  <circle cx="64" cy="168" r="22" fill="#1E1A14" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- Tiny H logo in avatar -->
+  <rect x="56" y="159" width="5" height="18" rx="1.5" fill="#D4A574"/>
+  <rect x="67" y="159" width="5" height="18" rx="1.5" fill="#D4A574"/>
+  <rect x="56" y="166" width="16" height="5" rx="1.5" fill="#D4A574"/>
+
+  <!-- AI response bubble (amber, branded) -->
+  <rect x="96" y="148" width="220" height="44" rx="22" fill="#D4A574"/>
+  <!-- Bubble tail -->
+  <polygon points="96,168 82,175 98,175" fill="#D4A574"/>
+  <text x="206" y="166" text-anchor="middle" fill="#14110D" font-size="13" font-weight="bold">myhermes.cloud</text>
+  <text x="206" y="183" text-anchor="middle" fill="#14110D" font-size="11">Ready to help 24/7</text>
+
+  <!-- Second user message -->
+  <rect x="275" y="215" width="155" height="40" rx="20" fill="#2A2318"/>
+  <text x="352" y="232" text-anchor="middle" fill="#B3A692" font-size="12">Schedule a meeting</text>
+  <text x="352" y="248" text-anchor="middle" fill="#B3A692" font-size="12">for tomorrow 9am</text>
+
+  <!-- AI typing indicator -->
+  <rect x="96" y="275" width="80" height="38" rx="19" fill="#2A2318"/>
+  <circle cx="120" cy="294" r="4" fill="#D4A574" opacity="0.6"/>
+  <circle cx="136" cy="294" r="4" fill="#D4A574" opacity="0.8"/>
+  <circle cx="152" cy="294" r="4" fill="#D4A574"/>
+
+  <!-- Cursor pointer (white arrow) -->
+  <path d="M406 240 L392 268 L400 263 L403 278 L408 277 L405 262 L416 266 Z" fill="#ECE4D7" opacity="0.9"/>
+</svg>

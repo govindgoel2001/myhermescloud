@@ -6,15 +6,15 @@ import { cn } from '@/lib/utils';
 const steps = [
   // Tab 0: On your computer
   [
-    { title: 'DOWNLOAD & INSTALL', image: '/images/how-card1-computer.webp' },
+    { title: 'DOWNLOAD & INSTALL', image: '/images/how-card1-myhermes.svg' },
     { title: 'CONNECT SKILLS & SERVICES', image: '/images/how-card2.webp' },
-    { title: 'MEET YOUR 24/7 COWORKER', image: '/images/how-card3.webp' },
+    { title: 'MEET YOUR 24/7 COWORKER', image: '/images/how-card3-myhermes.svg' },
   ],
   // Tab 1: In the cloud
   [
     { title: 'SIGN IN WITH GOOGLE', image: '/images/how-card1-cloud.webp' },
     { title: 'CONNECT SKILLS & SERVICES', image: '/images/how-card2.webp' },
-    { title: 'MEET YOUR 24/7 COWORKER', image: '/images/how-card3.webp' },
+    { title: 'MEET YOUR 24/7 COWORKER', image: '/images/how-card3-myhermes.svg' },
   ],
 ] as const;
 

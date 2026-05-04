@@ -1,0 +1,57 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <!-- Dark background -->
+  <rect width="480" height="360" fill="#100E09"/>
+
+  <!-- macOS window chrome -->
+  <rect x="40" y="30" width="400" height="280" rx="14" fill="#1A1208" stroke="#3A322A" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <rect x="40" y="30" width="400" height="44" rx="14" fill="#1E1A14"/>
+  <rect x="40" y="58" width="400" height="16" fill="#1E1A14"/>
+
+  <!-- Window dots -->
+  <circle cx="67" cy="52" r="7" fill="#FF5F56"/>
+  <circle cx="90" cy="52" r="7" fill="#FFBD2E"/>
+  <circle cx="113" cy="52" r="7" fill="#27C93F"/>
+
+  <!-- Window title -->
+  <text x="240" y="57" text-anchor="middle" fill="#B3A692" font-size="13">Finder</text>
+
+  <!-- Divider -->
+  <line x1="40" y1="74" x2="440" y2="74" stroke="#3A322A" stroke-width="1"/>
+
+  <!-- Left sidebar strip -->
+  <rect x="40" y="74" width="90" height="236" fill="#161208"/>
+  <line x1="130" y1="74" x2="130" y2="310" stroke="#3A322A" stroke-width="1"/>
+  <text x="85" y="110" text-anchor="middle" fill="#B3A692" font-size="11" opacity="0.7">Applications</text>
+  <text x="85" y="133" text-anchor="middle" fill="#B3A692" font-size="11" opacity="0.5">Downloads</text>
+  <text x="85" y="156" text-anchor="middle" fill="#B3A692" font-size="11" opacity="0.5">Documents</text>
+
+  <!-- myhermes.cloud app icon -->
+  <rect x="158" y="105" width="76" height="76" rx="18" fill="#1A1208" stroke="#D4A574" stroke-width="2"/>
+  <!-- H letterform inside icon -->
+  <rect x="172" y="119" width="9" height="34" rx="3" fill="#D4A574"/>
+  <rect x="201" y="119" width="9" height="34" rx="3" fill="#D4A574"/>
+  <rect x="172" y="132" width="38" height="9" rx="3" fill="#D4A574"/>
+  <!-- Mini wings inside icon -->
+  <path d="M175 122 Q169 114 162 117" stroke="#F0C896" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M207 122 Q213 114 220 117" stroke="#F0C896" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- App label -->
+  <text x="196" y="200" text-anchor="middle" fill="#ECE4D7" font-size="12">myhermes.cloud</text>
+
+  <!-- Arrow -->
+  <path d="M244 148 L290 148" stroke="#D4A574" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M282 139 L291 148 L282 157" stroke="#D4A574" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Applications folder icon -->
+  <rect x="310" y="108" width="72" height="64" rx="10" fill="#4A90D9"/>
+  <rect x="310" y="118" width="72" height="54" rx="6" fill="#5BA3F5"/>
+  <!-- Folder tab -->
+  <rect x="310" y="108" width="32" height="12" rx="6" fill="#5BA3F5"/>
+  <text x="346" y="200" text-anchor="middle" fill="#B3A692" font-size="12">Applications</text>
+
+  <!-- Wand/cursor icon -->
+  <path d="M350 138 L338 158" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="355" cy="133" r="5" fill="white" opacity="0.85"/>
+</svg>

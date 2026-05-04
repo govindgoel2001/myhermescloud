@@ -1,0 +1,15 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark rounded square background -->
+  <rect x="1" y="1" width="98" height="98" rx="22" fill="#1A1208" stroke="#D4A574" stroke-width="2"/>
+
+  <!-- Bold H letterform -->
+  <rect x="22" y="29" width="13" height="44" rx="4" fill="#D4A574"/>
+  <rect x="65" y="29" width="13" height="44" rx="4" fill="#D4A574"/>
+  <rect x="22" y="44" width="56" height="13" rx="4" fill="#D4A574"/>
+
+  <!-- Left wing arc sweeping up-outward -->
+  <path d="M26 32 Q16 17 6 23" stroke="#F0C896" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Right wing arc sweeping up-outward (mirror) -->
+  <path d="M74 32 Q84 17 94 23" stroke="#F0C896" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</svg>

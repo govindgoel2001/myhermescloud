@@ -1,0 +1,644 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e9]:
+          - link "How it works" [ref=e10] [cursor=pointer]:
+            - /url: /#how-it-work
+          - link "Features" [ref=e11] [cursor=pointer]:
+            - /url: /#features
+          - link "Comparison" [ref=e12] [cursor=pointer]:
+            - /url: /#comparison
+          - link "Blog" [ref=e13] [cursor=pointer]:
+            - /url: /blog
+          - link "Download" [ref=e14] [cursor=pointer]:
+            - /url: /#Download
+        - generic [ref=e16]:
+          - link "Run in Cloud" [ref=e17] [cursor=pointer]:
+            - /url: https://api.atomicbot.ai/auth/google
+            - img [ref=e19]
+            - generic [ref=e21]: Run in Cloud
+          - generic [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: https://discord.gg/2TXafRV69m
+            - link [ref=e24] [cursor=pointer]:
+              - /url: https://x.com/atomicbot_ai
+            - link [ref=e25] [cursor=pointer]:
+              - /url: https://www.facebook.com/people/Atomic-Bot-AI/61587265870765/
+            - link [ref=e26] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/atomicbot/
+            - link [ref=e27] [cursor=pointer]:
+              - /url: https://github.com/AtomicBot-ai
+      - text: 
+  - generic [ref=e30]:
+    - generic [ref=e32]:
+      - link "104,000+ stars on GitHub" [ref=e33] [cursor=pointer]:
+        - /url: https://github.com/NousResearch/hermes-agent
+      - generic [ref=e34]: •
+      - generic [ref=e35]: Powered by Nous Research
+    - heading "run ii hermes agent in one Click" [level=1] [ref=e37]:
+      - generic [ref=e38]: run ii hermes agent
+      - text: in one Click
+    - paragraph [ref=e40]: One minute and your self-improving AI agent is live 24/7
+    - link "Download App" [ref=e42] [cursor=pointer]:
+      - /url: "#"
+      - img [ref=e44]
+      - generic [ref=e47]: Download App
+  - generic [ref=e54]:
+    - heading "Full hermes power" [level=2] [ref=e56]:
+      - strong [ref=e57]: Full hermes power
+    - paragraph [ref=e59]: All the same capabilities as Hermes Agent now in a user-friendly native interface
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - heading "People love hermes agent" [level=2] [ref=e64]:
+        - strong [ref=e65]: People love hermes agent
+      - paragraph [ref=e67]: Atomic Bot made it easier
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - 'link "Gentleman Programming @G_Programming They were right #Hermes is a bomb, it sets up in two seconds and everything works. It even sends you audios via Telegram, the sexy one 20 11 241 121" [ref=e72] [cursor=pointer]':
+          - /url: https://x.com/G_Programming/status/2042299094442414489
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e76]:
+                - generic [ref=e77]: Gentleman Programming
+                - generic [ref=e78]: "@G_Programming"
+              - paragraph [ref=e79]: "They were right #Hermes is a bomb, it sets up in two seconds and everything works. It even sends you audios via Telegram, the sexy one"
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - img [ref=e83]
+                - generic [ref=e85]: "20"
+              - generic [ref=e86]:
+                - img [ref=e88]
+                - generic [ref=e91]: "11"
+              - generic [ref=e92]:
+                - img [ref=e94]
+                - generic [ref=e97]: "241"
+              - generic [ref=e98]:
+                - img [ref=e100]
+                - generic [ref=e102]: "121"
+        - link "Kartik @1kartikkabadi1 This is why i love hermes agent. My openclaw had auto update turned on and I didn’t even realise it was still installed. Because it was so hard to uninstall it, so i got compromised today. On the safe note, im good now. Rotated and secured everything, getting a new mac too. But this is why i love Hermes, it’s just a million times better than openclaw. I will say this, i am a openclaw hater. I started using it since jan 16, and every single day, it has at least broke once. Not to mention how many ever tokens, keys, and secrets it has leaked. Hermes for the win 1 2 34 26" [ref=e103] [cursor=pointer]:
+          - /url: https://x.com/1kartikkabadi1/status/2039030322587976036?s=20
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e107]:
+                - generic [ref=e108]: Kartik
+                - generic [ref=e109]: "@1kartikkabadi1"
+              - paragraph [ref=e110]: This is why i love hermes agent. My openclaw had auto update turned on and I didn’t even realise it was still installed. Because it was so hard to uninstall it, so i got compromised today. On the safe note, im good now. Rotated and secured everything, getting a new mac too. But this is why i love Hermes, it’s just a million times better than openclaw. I will say this, i am a openclaw hater. I started using it since jan 16, and every single day, it has at least broke once. Not to mention how many ever tokens, keys, and secrets it has leaked. Hermes for the win
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - img [ref=e114]
+                - generic [ref=e116]: "1"
+              - generic [ref=e117]:
+                - img [ref=e119]
+                - generic [ref=e122]: "2"
+              - generic [ref=e123]:
+                - img [ref=e125]
+                - generic [ref=e128]: "34"
+              - generic [ref=e129]:
+                - img [ref=e131]
+                - generic [ref=e133]: "26"
+        - link "Tony Simons @tonysimons_ After using Hermes Agent the past couple of weeks, I can confidently say this is the first AI agent platform I would be willing to market and distribute as a professional install and setup service for clients. 90 34 462 310" [ref=e134] [cursor=pointer]:
+          - /url: https://x.com/tonysimons_/status/2039596848340406744
+          - generic [ref=e135]:
+            - generic [ref=e136]:
+              - generic [ref=e138]:
+                - generic [ref=e139]: Tony Simons
+                - generic [ref=e140]: "@tonysimons_"
+              - paragraph [ref=e141]: After using Hermes Agent the past couple of weeks, I can confidently say this is the first AI agent platform I would be willing to market and distribute as a professional install and setup service for clients.
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - img [ref=e145]
+                - generic [ref=e147]: "90"
+              - generic [ref=e148]:
+                - img [ref=e150]
+                - generic [ref=e153]: "34"
+              - generic [ref=e154]:
+                - img [ref=e156]
+                - generic [ref=e159]: "462"
+              - generic [ref=e160]:
+                - img [ref=e162]
+                - generic [ref=e164]: "310"
+        - link "shawn @shawn_pana Hermes agent is insane I gave Hermes access to Browser Use so it has access to my social media accounts. It retains context about my codebase, tone, and workflows. Now i just ask it to post on X for me... 55 47 790 830" [ref=e165] [cursor=pointer]:
+          - /url: https://x.com/shawn_pana/status/2032601780538978671
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e169]:
+                - generic [ref=e170]: shawn
+                - generic [ref=e171]: "@shawn_pana"
+              - paragraph [ref=e172]:
+                - text: Hermes agent is insane
+                - text: I gave Hermes access to Browser Use so it has access to my social media accounts. It retains context about my codebase, tone, and workflows.
+                - text: Now i just ask it to post on X for me...
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - img [ref=e176]
+                - generic [ref=e178]: "55"
+              - generic [ref=e179]:
+                - img [ref=e181]
+                - generic [ref=e184]: "47"
+              - generic [ref=e185]:
+                - img [ref=e187]
+                - generic [ref=e190]: "790"
+              - generic [ref=e191]:
+                - img [ref=e193]
+                - generic [ref=e195]: "830"
+      - generic [ref=e196]:
+        - link "charles @carldlfr Simpler, more efficient, cleaner, elegant. Put an Hermes in your life. 4 5 12 9" [ref=e197] [cursor=pointer]:
+          - /url: https://x.com/carldlfr/status/2042582995442270404
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - generic [ref=e201]:
+                - generic [ref=e202]: charles
+                - generic [ref=e203]: "@carldlfr"
+              - paragraph [ref=e204]:
+                - text: Simpler, more efficient, cleaner, elegant.
+                - text: Put an Hermes in your life.
+            - generic [ref=e205]:
+              - generic [ref=e206]:
+                - img [ref=e208]
+                - generic [ref=e210]: "4"
+              - generic [ref=e211]:
+                - img [ref=e213]
+                - generic [ref=e216]: "5"
+              - generic [ref=e217]:
+                - img [ref=e219]
+                - generic [ref=e222]: "12"
+              - generic [ref=e223]:
+                - img [ref=e225]
+                - generic [ref=e227]: "9"
+        - link "Ok-Lock-9329 r/hermesagent I hear a lot of headaches about the 'claws', so pretty happy with Hermes so far. I feel once you find that one LLM model that works for you, you kinda want to stick with it if you can. 18 9" [ref=e228] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/hermesagent/comments/1sj2886/my_journey_with_hermes/
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - generic [ref=e232]:
+                - generic [ref=e233]: Ok-Lock-9329
+                - generic [ref=e234]: r/hermesagent
+              - paragraph [ref=e235]: I hear a lot of headaches about the 'claws', so pretty happy with Hermes so far. I feel once you find that one LLM model that works for you, you kinda want to stick with it if you can.
+            - generic [ref=e236]:
+              - generic [ref=e237]:
+                - img [ref=e239]
+                - generic [ref=e248]: "18"
+                - img [ref=e251]
+              - generic [ref=e254]:
+                - img [ref=e256]
+                - generic [ref=e259]: "9"
+              - img [ref=e262]
+        - link "Kevin Simback @KSimback I've been playing with Hermes agent all weekend and have to say that I'm truly impressed It was about a 5-min install and I've had zero issues so far, excellent right out of the box I've been feeding it all my crazy ideas just to see how it works and it has been fun! 30 14 346 360" [ref=e264] [cursor=pointer]:
+          - /url: https://x.chttps://x.com/KSimback/status/2028212426563330392om/pranavkarthik__/status/2009835051522162874
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e268]:
+                - generic [ref=e269]: Kevin Simback
+                - generic [ref=e270]: "@KSimback"
+              - paragraph [ref=e271]:
+                - text: I've been playing with Hermes agent all weekend and have to say that I'm truly impressed
+                - text: It was about a 5-min install and I've had zero issues so far, excellent right out of the box
+                - text: I've been feeding it all my crazy ideas just to see how it works and it has been fun!
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - img [ref=e275]
+                - generic [ref=e277]: "30"
+              - generic [ref=e278]:
+                - img [ref=e280]
+                - generic [ref=e283]: "14"
+              - generic [ref=e284]:
+                - img [ref=e286]
+                - generic [ref=e289]: "346"
+              - generic [ref=e290]:
+                - img [ref=e292]
+                - generic [ref=e294]: "360"
+        - link "Machina @EXM7777 do you understand what this means for agents? i've been locked in on Hermes for a few days now... and it's the best agent i've ever touched, not even close 48 50 1k 1k" [ref=e295] [cursor=pointer]:
+          - /url: https://x.com/Hormold/status/2011133394764382583
+          - generic [ref=e296]:
+            - generic [ref=e297]:
+              - generic [ref=e299]:
+                - generic [ref=e300]: Machina
+                - generic [ref=e301]: "@EXM7777"
+              - paragraph [ref=e302]:
+                - text: do you understand what this means for agents?
+                - text: i've been locked in on Hermes for a few days now...
+                - text: and it's the best agent i've ever touched, not even close
+            - generic [ref=e303]:
+              - generic [ref=e304]:
+                - img [ref=e306]
+                - generic [ref=e308]: "48"
+              - generic [ref=e309]:
+                - img [ref=e311]
+                - generic [ref=e314]: "50"
+              - generic [ref=e315]:
+                - img [ref=e317]
+                - generic [ref=e320]: 1k
+              - generic [ref=e321]:
+                - img [ref=e323]
+                - generic [ref=e325]: 1k
+      - generic [ref=e326]:
+        - link "CodeCultural7901 r/hermesagent Been using Hermes Agent for a while now and wanted to share why I think it's genuinely the better autonomous agent if you're serious about browser automation. 94 29" [ref=e327] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/hermesagent/comments/1s69sru/switched_from_openclaw_to_hermes_agent_not/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+          - generic [ref=e328]:
+            - generic [ref=e329]:
+              - generic [ref=e331]:
+                - generic [ref=e332]: CodeCultural7901
+                - generic [ref=e333]: r/hermesagent
+              - paragraph [ref=e334]: Been using Hermes Agent for a while now and wanted to share why I think it's genuinely the better autonomous agent if you're serious about browser automation.
+            - generic [ref=e335]:
+              - generic [ref=e336]:
+                - img [ref=e338]
+                - generic [ref=e347]: "94"
+                - img [ref=e350]
+              - generic [ref=e353]:
+                - img [ref=e355]
+                - generic [ref=e358]: "29"
+              - img [ref=e361]
+        - link "Eric Xu (e/Mettā) @xleaps Friends don’t let friends use OpenClaw Try Hermes agent and thank me later. 29 23 292 40" [ref=e363] [cursor=pointer]:
+          - /url: https://x.com/xleaps/status/2041542467053310247?s=20
+          - generic [ref=e364]:
+            - generic [ref=e365]:
+              - generic [ref=e367]:
+                - generic [ref=e368]: Eric Xu (e/Mettā)
+                - generic [ref=e369]: "@xleaps"
+              - paragraph [ref=e370]:
+                - text: Friends don’t let friends use OpenClaw
+                - text: Try Hermes agent and thank me later.
+            - generic [ref=e371]:
+              - generic [ref=e372]:
+                - img [ref=e374]
+                - generic [ref=e376]: "29"
+              - generic [ref=e377]:
+                - img [ref=e379]
+                - generic [ref=e382]: "23"
+              - generic [ref=e383]:
+                - img [ref=e385]
+                - generic [ref=e388]: "292"
+              - generic [ref=e389]:
+                - img [ref=e391]
+                - generic [ref=e393]: "40"
+        - link "The Boring Marketer @boringmarketer hermes feels fundamentally better than every other agent harness I've tested it manages its own memory and it actually works it proactively writes what it learns about you, searches your full conversation history, and compresses context intelligently when sessions get long excellent so far with dev tasks, no errors on Cron jobs, keeps me in the loop, great response formatting every session it truly feels it knows you better than the last. what I was hoping for from openclaw 90 17 475 319" [ref=e394] [cursor=pointer]:
+          - /url: https://x.com/boringmarketer/status/2038301480243867947
+          - generic [ref=e395]:
+            - generic [ref=e396]:
+              - generic [ref=e398]:
+                - generic [ref=e399]: The Boring Marketer
+                - generic [ref=e400]: "@boringmarketer"
+              - paragraph [ref=e401]:
+                - text: hermes feels fundamentally better than every other agent harness I've tested
+                - text: it manages its own memory and it actually works
+                - text: it proactively writes what it learns about you, searches your full conversation history, and compresses context intelligently when sessions get long
+                - text: excellent so far with dev tasks, no errors on Cron jobs, keeps me in the loop, great response formatting
+                - text: every session it truly feels it knows you better than the last. what I was hoping for from openclaw
+            - generic [ref=e402]:
+              - generic [ref=e403]:
+                - img [ref=e405]
+                - generic [ref=e407]: "90"
+              - generic [ref=e408]:
+                - img [ref=e410]
+                - generic [ref=e413]: "17"
+              - generic [ref=e414]:
+                - img [ref=e416]
+                - generic [ref=e419]: "475"
+              - generic [ref=e420]:
+                - img [ref=e422]
+                - generic [ref=e424]: "319"
+        - link "Ivan Fioravanti @ivanfioravanti I asked Hermes Agent, powered by MiniMax M2.7-highspeed to configure Docker on a new Mac Studio and migrate containers from other machines to consolidate and update everything at the same time. Done in few minutes, without any issue. Amazing! This is the Future, Now! 12 7 228 64" [ref=e425] [cursor=pointer]:
+          - /url: https://x.com/ivanfioravanti/status/2039367684517921209
+          - generic [ref=e426]:
+            - generic [ref=e427]:
+              - generic [ref=e429]:
+                - generic [ref=e430]: Ivan Fioravanti
+                - generic [ref=e431]: "@ivanfioravanti"
+              - paragraph [ref=e432]:
+                - text: I asked Hermes Agent, powered by MiniMax M2.7-highspeed to configure Docker on a new Mac Studio and migrate containers from other machines to consolidate and update everything at the same time. Done in few minutes, without any issue.
+                - text: Amazing! This is the Future, Now!
+            - generic [ref=e433]:
+              - generic [ref=e434]:
+                - img [ref=e436]
+                - generic [ref=e438]: "12"
+              - generic [ref=e439]:
+                - img [ref=e441]
+                - generic [ref=e444]: "7"
+              - generic [ref=e445]:
+                - img [ref=e447]
+                - generic [ref=e450]: "228"
+              - generic [ref=e451]:
+                - img [ref=e453]
+                - generic [ref=e455]: "64"
+    - link "43,200+ stars on GitHub" [ref=e457] [cursor=pointer]:
+      - /url: https://github.com/NousResearch/hermes-agent
+      - generic [ref=e458]:
+        - img [ref=e460]
+        - generic [ref=e462]: 43,200+ stars on GitHub
+        - img [ref=e464]
+      - generic [ref=e467]:
+        - img [ref=e469]
+        - img [ref=e472]
+        - img [ref=e475]
+        - img [ref=e478]
+        - img [ref=e481]
+        - img [ref=e484]
+        - img [ref=e487]
+        - img [ref=e490]
+        - img [ref=e493]
+        - img [ref=e496]
+        - img [ref=e499]
+        - img [ref=e502]
+        - img [ref=e505]
+        - img [ref=e508]
+        - img [ref=e511]
+  - generic [ref=e515]:
+    - generic [ref=e517]:
+      - heading "Atomic Bot" [level=2] [ref=e518]
+      - heading "running hermes yourself" [level=2] [ref=e519]:
+        - strong [ref=e520]: running hermes yourself
+    - generic [ref=e521]:
+      - generic [ref=e525]:
+        - generic [ref=e527]: Sign in with Google and go
+        - generic [ref=e529]: Clean web interface
+        - generic [ref=e531]: Skills and tools pre-installed
+        - generic [ref=e533]: Always online, 24/7 uptime
+        - generic [ref=e535]: One-click messenger connect
+      - generic [ref=e537]:
+        - generic [ref=e539]: Hermes Agent
+        - generic [ref=e540]:
+          - generic [ref=e542]: Install via terminal
+          - generic [ref=e544]: Configure services manually
+          - generic [ref=e546]: Set up Docker, SSH yourself
+          - generic [ref=e548]: Updates and restarts on you
+          - generic [ref=e550]: Manual messenger setup
+    - link "Run in Cloud" [ref=e552] [cursor=pointer]:
+      - /url: https://api.atomicbot.ai/auth/google
+      - img [ref=e554]
+      - generic [ref=e556]: Run in Cloud
+  - generic [ref=e558]:
+    - generic [ref=e559]:
+      - heading "What Atomic Bot can do for you" [level=2] [ref=e561]
+      - paragraph [ref=e563]: Atomic Bot turns Hermes into a personal agent that actually works
+    - generic [ref=e565]:
+      - generic [ref=e570]:
+        - generic [ref=e571]: Email management
+        - paragraph [ref=e572]: Clear threads, draft replies, and send follow-ups — in your tone.
+      - generic [ref=e577]:
+        - generic [ref=e578]: Calendar autopilot
+        - paragraph [ref=e579]: Schedule meetings, move events, and set reminders in seconds.
+      - generic [ref=e584]:
+        - generic [ref=e585]: Docs & PDFs reading
+        - paragraph [ref=e586]: Turn long documents into summaries, action items, and key takeaways.
+      - generic [ref=e591]:
+        - generic [ref=e592]: Monitor what matters
+        - paragraph [ref=e593]: Track trends, competitors, and mentions — get daily digests.
+      - generic [ref=e598]:
+        - generic [ref=e599]: Browser control
+        - paragraph [ref=e600]: "Complete routine web tasks on your screen: click, fill, submit."
+      - generic [ref=e605]:
+        - generic [ref=e606]: Travel assistance
+        - paragraph [ref=e607]: Handle check-ins, confirmations, and itinerary updates in one place.
+      - generic [ref=e612]:
+        - generic [ref=e613]: File organizer
+        - paragraph [ref=e614]: Find, rename, sort downloads, and keep folders clean.
+      - generic [ref=e619]:
+        - generic [ref=e620]: Build a second brain
+        - paragraph [ref=e621]: Store information organized and retrieve what you need when you need it.
+      - generic [ref=e626]:
+        - generic [ref=e627]: Task automation
+        - paragraph [ref=e628]: Automate repetitive tasks that drain your time and patience.
+  - generic [ref=e633]:
+    - heading "Privacy-first by Design" [level=2] [ref=e635]:
+      - text: Privacy-first
+      - text: by Design
+    - paragraph [ref=e637]:
+      - text: Keep your files on-device or run encrypted in the cloud.
+      - text: Open source. Full transparency.
+  - generic [ref=e640]:
+    - heading "choose your setup" [level=2] [ref=e642]
+    - generic [ref=e643]:
+      - generic [ref=e644]:
+        - generic [ref=e645]:
+          - generic [ref=e646]: Type
+          - generic [ref=e647]: Setup
+          - generic [ref=e648]: Privacy
+          - generic [ref=e649]: Access
+        - generic [ref=e650]:
+          - generic [ref=e651]:
+            - img [ref=e653]
+            - generic [ref=e655]: CLOUD
+          - generic [ref=e656]: Sign in & Run
+          - generic [ref=e657]: Encrypted
+          - generic [ref=e658]: Any device
+          - link "Start in Cloud" [ref=e659] [cursor=pointer]:
+            - /url: https://api.atomicbot.ai/auth/google
+            - generic [ref=e660]: Start in Cloud
+        - generic [ref=e661]:
+          - generic [ref=e662]:
+            - img [ref=e664]
+            - generic [ref=e667]: LOCAL
+          - generic [ref=e668]: One-click install
+          - generic [ref=e669]: On your device
+          - generic [ref=e670]: Mac or Windows
+          - button "Download" [ref=e672] [cursor=pointer]:
+            - generic [ref=e673]: Download
+            - generic [ref=e674]: 
+      - text: 
+    - paragraph [ref=e676]: Both options run full Hermes. Pick what fits your workflow.
+  - generic [ref=e680]:
+    - generic [ref=e681]:
+      - heading "How it works" [level=2] [ref=e683]: How it works
+      - paragraph [ref=e685]: From zero to ready — fast
+      - generic [ref=e686]:
+        - generic [ref=e688] [cursor=pointer]: On your computer
+        - generic [ref=e690] [cursor=pointer]: In the cloud
+    - generic [ref=e691]:
+      - generic [ref=e692]:
+        - heading "DOWNLOAD & INSTALL" [level=3] [ref=e695]:
+          - text: DOWNLOAD
+          - text: "& INSTALL"
+        - generic [ref=e699]: "1"
+      - generic [ref=e700]:
+        - heading "CONNECT SKILLS & SERVICES" [level=3] [ref=e703]:
+          - text: CONNECT
+          - text: SKILLS & SERVICES
+        - generic [ref=e707]: "2"
+      - generic [ref=e708]:
+        - heading "MEET YOUR 24/7 COWORKER" [level=3] [ref=e711]:
+          - text: MEET YOUR
+          - text: 24/7 COWORKER
+        - generic [ref=e715]: "3"
+    - button "Download" [ref=e719] [cursor=pointer]:
+      - generic [ref=e720]: Download
+  - generic [ref=e723]:
+    - heading "Features" [level=2] [ref=e726]
+    - generic [ref=e729]:
+      - generic [ref=e731]:
+        - generic [ref=e732]: SIMPLE INSTALLER
+        - paragraph [ref=e733]: Atomic Bot guides you through setup step-by-step. Install, connect, and start using your assistant in minutes.
+      - generic [ref=e735]:
+        - generic [ref=e736]: PERSISTENT MEMORY
+        - paragraph [ref=e737]: It remembers your preferences, ongoing tasks, and important details on your Mac. The more you use it, the more it understands how you work.
+      - generic [ref=e739]:
+        - generic [ref=e740]: RUNS ON YOUR LOCAL DEVICE
+        - paragraph [ref=e741]: Atomic Bot runs on your computer. Your assistant stays close to your data for maximum privacy and full control.
+      - generic [ref=e743]:
+        - generic [ref=e744]: BROWSER CONTROL
+        - paragraph [ref=e745]: Atomic Bot completes web tasks for you. Open websites, click through flows, fill forms, and collect information — directly from chat.
+      - generic [ref=e747]:
+        - generic [ref=e748]: MULTIPLE AI MODELS
+        - paragraph [ref=e749]: Choose the AI engine that fits your workflow. Use Claude, GPT, Gemini and more — switch anytime.
+      - generic [ref=e751]:
+        - generic [ref=e752]: SCHEDULE TASKS
+        - paragraph [ref=e753]: Atomic Bot can message you first, run recurring tasks, and keep an eye on what matters. You stay ahead while it handles the routine.
+  - generic [ref=e756]:
+    - heading "set up your ai assistant" [level=2] [ref=e758]
+    - generic [ref=e759]:
+      - generic [ref=e760]:
+        - generic [ref=e761]:
+          - text: run in
+          - text: personal cloud
+        - link "Run in Cloud" [ref=e764] [cursor=pointer]:
+          - /url: https://api.atomicbot.ai/auth/google
+          - img [ref=e766]
+          - generic [ref=e770]: Run in Cloud
+      - generic [ref=e771]:
+        - generic [ref=e772]:
+          - text: download to
+          - text: local device
+        - generic [ref=e773]:
+          - link "macOS Live" [ref=e774] [cursor=pointer]:
+            - /url: https://github.com/AtomicBot-ai/atomicbot/releases/download/v1.0.109/Atomic.Bot-1.0.109-arm64.dmg
+            - img [ref=e776]
+            - generic [ref=e778]:
+              - generic [ref=e779]: macOS
+              - generic [ref=e782]: Live
+          - link "Windows Live" [ref=e783] [cursor=pointer]:
+            - /url: https://github.com/AtomicBot-ai/atomicbot/releases/download/v1.0.109/Atomic-Bot-1.0.109-x64-win.exe
+            - img [ref=e785]
+            - generic [ref=e787]:
+              - generic [ref=e788]: Windows
+              - generic [ref=e791]: Live
+          - link "Mac Mini Live" [ref=e792] [cursor=pointer]:
+            - /url: https://github.com/AtomicBot-ai/atomicbot/releases/download/v1.0.109/Atomic.Bot-1.0.109-arm64.dmg
+            - img [ref=e794]
+            - generic [ref=e814]:
+              - generic [ref=e815]: Mac Mini
+              - generic [ref=e818]: Live
+          - link "Linux Coming Soon":
+            - /url: "#"
+            - generic:
+              - img
+            - generic:
+              - generic: Linux
+              - generic: Coming Soon
+          - link "iOS Coming Soon":
+            - /url: "#"
+            - generic:
+              - img
+            - generic:
+              - generic: iOS
+              - generic: Coming Soon
+          - link "Android Coming Soon":
+            - /url: "#"
+            - generic:
+              - img
+            - generic:
+              - generic: Android
+              - generic: Coming Soon
+  - generic [ref=e821]:
+    - generic [ref=e822]:
+      - heading "Connected" [level=2] [ref=e823]: Connected
+      - generic [ref=e824]:
+        - heading "to" [level=2] [ref=e825]
+        - heading "1 0 0" [level=2] [ref=e827]:
+          - generic [ref=e828]:
+            - generic [ref=e833]: "1"
+            - generic [ref=e838]: "0"
+            - generic [ref=e843]: "0"
+        - heading "+" [level=2] [ref=e846]
+        - heading "APPS" [level=2] [ref=e847]
+    - paragraph [ref=e849]: Bring your daily tools into one assistant
+  - generic [ref=e852]:
+    - generic [ref=e853]:
+      - generic [ref=e854]:
+        - generic [ref=e855]:
+          - heading "7 0 0" [level=2] [ref=e857]:
+            - generic [ref=e858]:
+              - generic [ref=e863]: "7"
+              - generic [ref=e868]: "0"
+              - generic [ref=e873]: "0"
+          - heading "+" [level=2] [ref=e876]
+        - heading "Personalized skills" [level=2] [ref=e877]
+      - paragraph [ref=e879]: Core skills come pre-installed. Add more from the marketplace — and tune your assistant to work your way
+    - generic [ref=e882]:
+      - generic [ref=e887]:
+        - generic [ref=e888]: Email Assistant
+        - paragraph [ref=e889]: Clean up threads, draft replies, send follow-ups
+      - generic [ref=e894]:
+        - generic [ref=e895]: Browser Autopilot
+        - paragraph [ref=e896]: Fill forms, click through flows, collect info
+      - generic [ref=e901]:
+        - generic [ref=e902]: File Organizer
+        - paragraph [ref=e903]: Sort downloads, rename files, keep folders tidy
+      - generic [ref=e908]:
+        - generic [ref=e909]: Web Monitor
+        - paragraph [ref=e910]: Track pages, prices, and changes — get auto alerts
+      - generic [ref=e915]:
+        - generic [ref=e916]: MCP Integrations
+        - paragraph [ref=e917]: Connect to external tools and APIs via MCP servers
+      - generic [ref=e922]:
+        - generic [ref=e923]: PDF & Docs Summarizer
+        - paragraph [ref=e924]: Summarize long PDFs, docs, and threads into action items
+      - generic [ref=e929]:
+        - generic [ref=e930]: GitHub Helper
+        - paragraph [ref=e931]: Read PRs, summarize changes, draft release notes
+      - generic [ref=e936]:
+        - generic [ref=e937]: More...
+        - paragraph [ref=e938]: More-more-more
+  - generic [ref=e941]:
+    - heading "FAQ" [level=2] [ref=e942]: FAQ
+    - generic [ref=e943]:
+      - generic [ref=e945] [cursor=pointer]:
+        - generic [ref=e947]: What is Hermes Agent?
+        - paragraph [ref=e950]: Hermes Agent is an open-source, self-improving AI agent built by Nous Research. It runs autonomously, learns from experience, and gets more capable over time.
+      - generic [ref=e952] [cursor=pointer]:
+        - generic [ref=e954]: What's the difference between your cloud and self-hosting?
+        - paragraph [ref=e957]: Same Hermes Agent, zero setup. We handle provisioning, updates, security, and uptime. You get a clean web interface and instant messenger integration.
+      - generic [ref=e959] [cursor=pointer]:
+        - generic [ref=e961]: Which AI models does Hermes support?
+        - paragraph [ref=e964]: Claude, GPT, Gemini, Nous Portal, OpenRouter, and any OpenAI-compatible endpoint. You can switch models at any time.
+      - generic [ref=e966] [cursor=pointer]:
+        - generic [ref=e968]: Can I talk to Hermes from my phone?
+        - paragraph [ref=e971]: Yes. Connect Telegram, WhatsApp, Discord, Slack, Signal, or any of the 14+ supported platforms.
+      - generic [ref=e973] [cursor=pointer]:
+        - generic [ref=e975]: Is my data private?
+        - paragraph [ref=e978]: Each instance is fully isolated and encrypted. We don't log your conversations.
+      - generic [ref=e980] [cursor=pointer]:
+        - generic [ref=e982]: Is Hermes Agent open source?
+        - paragraph [ref=e985]:
+          - text: Yes. MIT License. Full source code at
+          - text: github.com/NousResearch/hermes-agent.
+      - generic [ref=e987] [cursor=pointer]:
+        - generic [ref=e989]: Can I cancel subscription anytime?
+        - paragraph [ref=e992]: Yes. No lock-in, no commitments.
+  - link "Run Atomic Bot" [ref=e996] [cursor=pointer]:
+    - /url: https://api.atomicbot.ai/auth/google
+    - generic [ref=e998]: Run Atomic Bot
+  - generic [ref=e1001]:
+    - paragraph [ref=e1003]: Atomic Bot © 2026 Atomic bot, we comply with GDPR, CCIA, etc.
+    - generic [ref=e1004]:
+      - generic [ref=e1005]:
+        - link [ref=e1006] [cursor=pointer]:
+          - /url: https://x.com/atomicbot_ai
+        - link [ref=e1007] [cursor=pointer]:
+          - /url: https://github.com/AtomicBot-ai/
+        - link [ref=e1008] [cursor=pointer]:
+          - /url: https://discord.gg/2TXafRV69m
+        - link [ref=e1009] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/atomicbot/
+        - link [ref=e1010] [cursor=pointer]:
+          - /url: https://www.facebook.com/people/Atomic-Bot-AI/61587265870765/
+      - generic [ref=e1011]:
+        - link "Blog" [ref=e1012] [cursor=pointer]:
+          - /url: /blog
+        - link "Privacy Policy" [ref=e1013] [cursor=pointer]:
+          - /url: /privacy-policy
+        - link "Terms of Service" [ref=e1014] [cursor=pointer]:
+          - /url: /terms-of-service
+        - link "support@atomicbot.ai" [ref=e1015] [cursor=pointer]:
+          - /url: mailto:support@atomicbot.ai

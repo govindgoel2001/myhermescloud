@@ -1,0 +1,608 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "myhermes.cloud" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Main navigation" [ref=e5]:
+        - link "How it works" [ref=e6] [cursor=pointer]:
+          - /url: /#how-it-works
+        - link "Features" [ref=e7] [cursor=pointer]:
+          - /url: /#features
+        - link "Comparison" [ref=e8] [cursor=pointer]:
+          - /url: /#comparison
+        - link "Download" [ref=e9] [cursor=pointer]:
+          - /url: /#download
+      - generic [ref=e10]:
+        - link "Run in Cloud" [ref=e11] [cursor=pointer]:
+          - /url: "#cloud"
+        - generic [ref=e12]:
+          - link "Discord" [ref=e13] [cursor=pointer]:
+            - /url: https://discord.gg/2TXafRV69m
+            - img [ref=e14]
+          - link "X / Twitter" [ref=e16] [cursor=pointer]:
+            - /url: https://x.com/myhermes_cloud
+            - img [ref=e17]
+          - link "Facebook" [ref=e19] [cursor=pointer]:
+            - /url: https://facebook.com/myhermes.cloud
+            - img [ref=e20]
+          - link "LinkedIn" [ref=e22] [cursor=pointer]:
+            - /url: https://linkedin.com/company/myhermes-cloud
+            - img [ref=e23]
+          - link "GitHub" [ref=e25] [cursor=pointer]:
+            - /url: https://github.com/myhermes-cloud
+            - img [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e32]:
+        - link "104,000+ stars on GitHub" [ref=e33] [cursor=pointer]:
+          - /url: https://github.com/NousResearch/hermes-agent
+        - generic [ref=e34]: •
+        - generic [ref=e35]: Powered by Nous Research
+      - heading "HERMES-AGENT IN ONE CLICK" [level=1] [ref=e36]:
+        - generic [ref=e37]: HERMES-AGENT
+        - generic [ref=e38]: IN ONE CLICK
+      - paragraph [ref=e39]: One minute and your self-improving AI agent is live 24/7
+      - generic [ref=e40]:
+        - link "Run in Cloud" [ref=e41] [cursor=pointer]:
+          - /url: "#cloud"
+          - img [ref=e42]
+          - text: Run in Cloud
+        - link "Download App" [ref=e44] [cursor=pointer]:
+          - /url: "#download"
+          - img [ref=e45]
+          - text: Download App
+      - img "Hermes Agent interface" [ref=e49]
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - img [ref=e53]
+        - generic [ref=e60]: ×
+        - img [ref=e62]:
+          - generic [ref=e73]: HERMES AGENT
+      - heading "FULL HERMES POWER" [level=2] [ref=e74]
+      - paragraph [ref=e75]: All the same capabilities as Hermes Agent now in a user-friendly native interface
+    - generic [ref=e76]:
+      - generic [ref=e77]: People love hermes agent
+      - heading "MYHERMES.CLOUD MADE IT EASIER" [level=2] [ref=e78]
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: Gentleman Programming
+            - generic [ref=e84]: "@G_Programming"
+          - paragraph [ref=e85]: "They were right #Hermes is a bomb, it sets up in two seconds and everything works. It even sends you audios via Telegram, the sexy one"
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - img [ref=e88]
+              - text: "20"
+            - generic [ref=e90]:
+              - img [ref=e91]
+              - text: "11"
+            - generic [ref=e96]:
+              - img [ref=e97]
+              - text: "241"
+            - generic [ref=e99]:
+              - img [ref=e100]
+              - text: "121"
+        - generic [ref=e102]:
+          - generic [ref=e104]:
+            - generic [ref=e105]: Kartik
+            - generic [ref=e106]: "@1kartikkabadi1"
+          - paragraph [ref=e107]: This is why i love hermes agent. My openclaw had auto update turned on and I didn't even realise it was still installed. Because it was so hard to uninstall it, so i got compromised today. On the safe note, im good now. Rotated and secured everything, getting a new mac too. But this is why i love Hermes, it's just a million times better than openclaw.
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - img [ref=e110]
+              - text: "1"
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - text: "2"
+            - generic [ref=e118]:
+              - img [ref=e119]
+              - text: "34"
+            - generic [ref=e121]:
+              - img [ref=e122]
+              - text: "26"
+        - generic [ref=e124]:
+          - generic [ref=e126]:
+            - generic [ref=e127]: Tony Simons
+            - generic [ref=e128]: "@tonysimons_"
+          - paragraph [ref=e129]: After using Hermes Agent the past couple of weeks, I can confidently say this is the best AI agent I've ever used. The setup was painless and the results speak for themselves.
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - img [ref=e132]
+              - text: "5"
+            - generic [ref=e134]:
+              - img [ref=e135]
+              - text: "8"
+            - generic [ref=e140]:
+              - img [ref=e141]
+              - text: "127"
+            - generic [ref=e143]:
+              - img [ref=e144]
+              - text: "44"
+        - generic [ref=e146]:
+          - generic [ref=e148]:
+            - generic [ref=e149]: Ok-Lock-9329
+            - generic [ref=e150]: r/hermesagent
+          - paragraph [ref=e151]: I hear a lot of headaches about the 'claws', so pretty happy with Hermes so far. I feel once you find that one LLM model that works for you, you kinda want to stick with it if you can.
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - img [ref=e154]
+              - text: "18"
+            - generic [ref=e156]:
+              - img [ref=e157]
+              - text: "9"
+        - generic [ref=e159]:
+          - generic [ref=e161]:
+            - generic [ref=e162]: Kevin Simback
+            - generic [ref=e163]: "@KSimback"
+          - paragraph [ref=e164]: I've been playing with Hermes agent all weekend and have to say that I'm truly impressed. It was about a 5-min install and I've had zero issues so far, excellent right out of the box. I've been feeding it all my crazy ideas just to see how it works and it has been fun!
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - img [ref=e167]
+              - text: "30"
+            - generic [ref=e169]:
+              - img [ref=e170]
+              - text: "14"
+            - generic [ref=e175]:
+              - img [ref=e176]
+              - text: "346"
+            - generic [ref=e178]:
+              - img [ref=e179]
+              - text: "360"
+        - generic [ref=e181]:
+          - generic [ref=e183]:
+            - generic [ref=e184]: Eric Xu (e/Mettā)
+            - generic [ref=e185]: "@xleaps"
+          - paragraph [ref=e186]: Friends don't let friends use OpenClaw. Try Hermes agent and thank me later.
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - img [ref=e189]
+              - text: "29"
+            - generic [ref=e191]:
+              - img [ref=e192]
+              - text: "23"
+            - generic [ref=e197]:
+              - img [ref=e198]
+              - text: "292"
+            - generic [ref=e200]:
+              - img [ref=e201]
+              - text: "40"
+        - generic [ref=e203]:
+          - generic [ref=e205]:
+            - generic [ref=e206]: The Boring Marketer
+            - generic [ref=e207]: "@boringmarketer"
+          - paragraph [ref=e208]: hermes feels fundamentally better than every other agent harness I've tested. it manages its own memory and it actually works. it proactively writes what it learns about you, searches your full conversation history, and compresses context intelligently when sessions get long.
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - img [ref=e211]
+              - text: "12"
+            - generic [ref=e213]:
+              - img [ref=e214]
+              - text: "31"
+            - generic [ref=e219]:
+              - img [ref=e220]
+              - text: "198"
+            - generic [ref=e222]:
+              - img [ref=e223]
+              - text: "87"
+        - generic [ref=e225]:
+          - generic [ref=e227]:
+            - generic [ref=e228]: Sarah Chen
+            - generic [ref=e229]: "@sarahcodes"
+          - paragraph [ref=e230]: Been using Hermes for 3 weeks. My inbox is finally manageable. The email management skill alone is worth it.
+          - generic [ref=e231]:
+            - generic [ref=e232]:
+              - img [ref=e233]
+              - text: "4"
+            - generic [ref=e235]:
+              - img [ref=e236]
+              - text: "7"
+            - generic [ref=e241]:
+              - img [ref=e242]
+              - text: "89"
+            - generic [ref=e244]:
+              - img [ref=e245]
+              - text: "22"
+        - generic [ref=e247]:
+          - generic [ref=e249]:
+            - generic [ref=e250]: Marcus_Dev
+            - generic [ref=e251]: r/LocalLLaMA
+          - paragraph [ref=e252]: Compared to every other agent wrapper I've tried, this one actually respects your privacy. Local mode is excellent.
+          - generic [ref=e253]:
+            - generic [ref=e254]:
+              - img [ref=e255]
+              - text: "94"
+            - generic [ref=e257]:
+              - img [ref=e258]
+              - text: "29"
+        - generic [ref=e260]:
+          - generic [ref=e262]:
+            - generic [ref=e263]: ProductHunt User
+            - generic [ref=e264]: "@ph_user"
+          - paragraph [ref=e265]: Zero to productive AI agent in under 2 minutes. Genuinely impressive onboarding.
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - img [ref=e268]
+              - text: "3"
+            - generic [ref=e270]:
+              - img [ref=e271]
+              - text: "5"
+            - generic [ref=e276]:
+              - img [ref=e277]
+              - text: "67"
+            - generic [ref=e279]:
+              - img [ref=e280]
+              - text: "18"
+        - generic [ref=e282]:
+          - generic [ref=e284]:
+            - generic [ref=e285]: Alex Volta
+            - generic [ref=e286]: "@alexvolta_ai"
+          - paragraph [ref=e287]: The persistent memory feature is what separates Hermes from everything else. It actually learns how I work.
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - img [ref=e290]
+              - text: "8"
+            - generic [ref=e292]:
+              - img [ref=e293]
+              - text: "15"
+            - generic [ref=e298]:
+              - img [ref=e299]
+              - text: "156"
+            - generic [ref=e301]:
+              - img [ref=e302]
+              - text: "54"
+        - generic [ref=e304]:
+          - generic [ref=e306]:
+            - generic [ref=e307]: DataNerd42
+            - generic [ref=e308]: r/artificial
+          - paragraph [ref=e309]: Open source + self-hostable + actually works? Rare combo. Running it locally on my M3 Mac with zero issues.
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - img [ref=e312]
+              - text: "73"
+            - generic [ref=e314]:
+              - img [ref=e315]
+              - text: "14"
+    - generic [ref=e317]:
+      - heading "MYHERMES.CLOUD VS RUNNING HERMES YOURSELF" [level=2] [ref=e318]:
+        - text: MYHERMES.CLOUD
+        - generic [ref=e319]: VS
+        - text: RUNNING HERMES YOURSELF
+      - generic [ref=e320]:
+        - generic [ref=e321]:
+          - generic [ref=e322]: myhermes.cloud
+          - generic [ref=e323]:
+            - generic [ref=e324]:
+              - img [ref=e326]
+              - generic [ref=e328]: Sign in with Google and go
+            - generic [ref=e329]:
+              - img [ref=e331]
+              - generic [ref=e333]: Clean web interface
+            - generic [ref=e334]:
+              - img [ref=e336]
+              - generic [ref=e338]: Skills and tools pre-installed
+            - generic [ref=e339]:
+              - img [ref=e341]
+              - generic [ref=e343]: Always online, 24/7 uptime
+            - generic [ref=e344]:
+              - img [ref=e346]
+              - generic [ref=e348]: One-click messenger connect
+          - button "Run in Cloud" [ref=e349]
+        - generic [ref=e350]:
+          - generic [ref=e351]: Hermes Agent
+          - generic [ref=e352]:
+            - generic [ref=e353]:
+              - img [ref=e355]
+              - generic [ref=e358]: Install via terminal
+            - generic [ref=e359]:
+              - img [ref=e361]
+              - generic [ref=e364]: Configure services manually
+            - generic [ref=e365]:
+              - img [ref=e367]
+              - generic [ref=e370]: Set up Docker, SSH yourself
+            - generic [ref=e371]:
+              - img [ref=e373]
+              - generic [ref=e376]: Updates and restarts on you
+            - generic [ref=e377]:
+              - img [ref=e379]
+              - generic [ref=e382]: Manual messenger setup
+    - generic [ref=e383]:
+      - generic [ref=e384]:
+        - heading "WHAT MYHERMES.CLOUD CAN DO FOR YOU" [level=2] [ref=e385]
+        - paragraph [ref=e386]: myhermes.cloud turns Hermes into a personal agent that actually works
+      - generic [ref=e387]:
+        - generic [ref=e388]:
+          - img [ref=e390]
+          - generic [ref=e393]:
+            - heading "Email management" [level=3] [ref=e394]
+            - paragraph [ref=e395]: Clear threads, draft replies, and send follow-ups — in your tone.
+        - generic [ref=e396]:
+          - img [ref=e398]
+          - generic [ref=e400]:
+            - heading "Calendar autopilot" [level=3] [ref=e401]
+            - paragraph [ref=e402]: Schedule meetings, move events, and set reminders in seconds.
+        - generic [ref=e403]:
+          - img [ref=e405]
+          - generic [ref=e408]:
+            - heading "Docs & PDFs reading" [level=3] [ref=e409]
+            - paragraph [ref=e410]: Turn long documents into summaries, action items, and key takeaways.
+        - generic [ref=e411]:
+          - img [ref=e413]
+          - generic [ref=e416]:
+            - heading "Monitor what matters" [level=3] [ref=e417]
+            - paragraph [ref=e418]: Track trends, competitors, and mentions — get daily digests.
+        - generic [ref=e419]:
+          - img [ref=e421]
+          - generic [ref=e424]:
+            - heading "Browser control" [level=3] [ref=e425]
+            - paragraph [ref=e426]: "Complete routine web tasks on your screen: click, fill, submit."
+        - generic [ref=e427]:
+          - img [ref=e429]
+          - generic [ref=e431]:
+            - heading "Travel assistance" [level=3] [ref=e432]
+            - paragraph [ref=e433]: Handle check-ins, confirmations, and itinerary updates in one place.
+        - generic [ref=e434]:
+          - img [ref=e436]
+          - generic [ref=e438]:
+            - heading "File organizer" [level=3] [ref=e439]
+            - paragraph [ref=e440]: Find, rename, sort downloads, and keep folders clean.
+        - generic [ref=e441]:
+          - img [ref=e443]
+          - generic [ref=e451]:
+            - heading "Build a second brain" [level=3] [ref=e452]
+            - paragraph [ref=e453]: Store information organized and retrieve what you need when you need it.
+        - generic [ref=e454]:
+          - img [ref=e456]
+          - generic [ref=e459]:
+            - heading "Task automation" [level=3] [ref=e460]
+            - paragraph [ref=e461]: Automate repetitive tasks that drain your focus.
+    - generic [ref=e464]:
+      - img [ref=e466]
+      - heading "PRIVACY-FIRST BY DESIGN" [level=2] [ref=e469]:
+        - text: PRIVACY-FIRST
+        - text: BY DESIGN
+      - paragraph [ref=e470]: Keep your files on-device or run encrypted in the cloud. Open source. Full transparency.
+    - generic [ref=e471]:
+      - heading "CHOOSE YOUR SETUP" [level=2] [ref=e472]
+      - generic [ref=e474]:
+        - generic [ref=e475]:
+          - generic [ref=e476]: Type
+          - generic [ref=e477]: Setup
+          - generic [ref=e478]: Privacy
+          - generic [ref=e479]: Access
+        - generic [ref=e481]:
+          - generic [ref=e482]:
+            - img [ref=e483]
+            - text: CLOUD
+          - generic [ref=e485]: Sign in & Run
+          - generic [ref=e486]: Encrypted
+          - generic [ref=e487]: Any device
+          - link "Start in Cloud" [ref=e488] [cursor=pointer]:
+            - /url: "#cloud"
+        - generic [ref=e489]:
+          - generic [ref=e490]:
+            - img [ref=e491]
+            - text: LOCAL
+          - generic [ref=e493]: One-click install
+          - generic [ref=e494]: On your device
+          - generic [ref=e495]: Mac or Windows
+          - link "Download" [ref=e496] [cursor=pointer]:
+            - /url: "#download"
+            - text: Download
+            - img [ref=e497]
+      - paragraph [ref=e499]: Both options run full Hermes. Pick what fits your workflow.
+    - generic [ref=e500]:
+      - heading "HOW IT WORKS" [level=2] [ref=e501]
+      - paragraph [ref=e502]: From zero to ready — fast
+      - generic [ref=e503]:
+        - button "On your computer" [ref=e504] [cursor=pointer]
+        - button "In the cloud" [ref=e505] [cursor=pointer]
+      - generic [ref=e506]:
+        - generic [ref=e507]:
+          - img "DOWNLOAD & INSTALL" [ref=e508]
+          - generic [ref=e509]:
+            - heading "DOWNLOAD & INSTALL" [level=3] [ref=e510]
+            - generic [ref=e512]: "1"
+        - generic [ref=e514]:
+          - img "CONNECT SKILLS & SERVICES" [ref=e515]
+          - generic [ref=e516]:
+            - heading "CONNECT SKILLS & SERVICES" [level=3] [ref=e517]
+            - generic [ref=e520]: "2"
+        - generic [ref=e522]:
+          - img "MEET YOUR 24/7 COWORKER" [ref=e523]
+          - generic [ref=e524]:
+            - heading "MEET YOUR 24/7 COWORKER" [level=3] [ref=e525]
+            - generic [ref=e528]: "3"
+      - link "Download" [ref=e529] [cursor=pointer]:
+        - /url: "#download"
+    - generic [ref=e530]:
+      - heading "FEATURES" [level=2] [ref=e531]
+      - generic [ref=e532]:
+        - generic [ref=e533]:
+          - generic [ref=e534]: SIMPLE INSTALLER
+          - heading "SIMPLE INSTALLER" [level=3] [ref=e535]
+          - paragraph [ref=e536]: myhermes.cloud guides you through setup step-by-step. Install, connect, and start using your assistant in minutes.
+        - img "SIMPLE INSTALLER" [ref=e537]
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - generic [ref=e540]: PERSISTENT MEMORY
+          - heading "PERSISTENT MEMORY" [level=3] [ref=e541]
+          - paragraph [ref=e542]: It remembers your preferences, ongoing tasks, and important details on your Mac. The more you use it, the more it understands how you work.
+        - img "PERSISTENT MEMORY" [ref=e543]
+      - generic [ref=e544]:
+        - generic [ref=e545]:
+          - generic [ref=e546]: RUNS ON YOUR LOCAL DEVICE
+          - heading "RUNS ON YOUR LOCAL DEVICE" [level=3] [ref=e547]
+          - paragraph [ref=e548]: myhermes.cloud runs on your computer. Your assistant stays close to your data for maximum privacy and full control.
+        - img "RUNS ON YOUR LOCAL DEVICE" [ref=e549]
+      - generic [ref=e550]:
+        - generic [ref=e551]:
+          - generic [ref=e552]: BROWSER CONTROL
+          - heading "BROWSER CONTROL" [level=3] [ref=e553]
+          - paragraph [ref=e554]: myhermes.cloud completes web tasks for you. Open websites, click through flows, fill forms, and collect information — directly from chat.
+        - img "BROWSER CONTROL" [ref=e555]
+      - generic [ref=e556]:
+        - generic [ref=e557]:
+          - generic [ref=e558]: MULTIPLE AI MODELS
+          - heading "MULTIPLE AI MODELS" [level=3] [ref=e559]
+          - paragraph [ref=e560]: Choose the AI engine that fits your workflow. Use Claude, GPT, Gemini and more — switch anytime.
+        - img "MULTIPLE AI MODELS" [ref=e561]
+      - generic [ref=e562]:
+        - generic [ref=e563]:
+          - generic [ref=e564]: SCHEDULE TASKS
+          - heading "SCHEDULE TASKS" [level=3] [ref=e565]
+          - paragraph [ref=e566]: myhermes.cloud can message you first, run recurring tasks, and keep an eye on what matters. You stay ahead while it handles the routine.
+        - img "SCHEDULE TASKS" [ref=e567]
+    - generic [ref=e568]:
+      - heading "SET UP YOUR AI ASSISTANT" [level=2] [ref=e569]
+      - generic [ref=e570]:
+        - generic [ref=e571]:
+          - heading "RUN IN PERSONAL CLOUD" [level=3] [ref=e572]:
+            - text: RUN IN
+            - text: PERSONAL CLOUD
+          - img "Mobile interface" [ref=e573]
+          - link "+ Run in Cloud" [ref=e574] [cursor=pointer]:
+            - /url: "#cloud"
+        - generic [ref=e575]:
+          - heading "DOWNLOAD TO LOCAL DEVICE" [level=3] [ref=e576]:
+            - text: DOWNLOAD TO
+            - text: LOCAL DEVICE
+          - generic [ref=e577]:
+            - generic [ref=e578]:
+              - img [ref=e579]
+              - generic [ref=e582]: macOS
+              - generic [ref=e583]: ● Live
+            - generic [ref=e584]:
+              - img [ref=e585]
+              - generic [ref=e587]: Windows
+              - generic [ref=e588]: ● Live
+            - generic [ref=e589]:
+              - img [ref=e590]
+              - generic [ref=e593]: Mac Mini
+              - generic [ref=e594]: ● Live
+            - generic [ref=e595]:
+              - img [ref=e596]
+              - generic [ref=e598]: Linux
+              - generic [ref=e599]: Coming Soon
+            - generic [ref=e600]:
+              - img [ref=e601]
+              - generic [ref=e603]: iOS
+              - generic [ref=e604]: Coming Soon
+            - generic [ref=e605]:
+              - img [ref=e606]
+              - generic [ref=e608]: Android
+              - generic [ref=e609]: Coming Soon
+    - generic [ref=e610]:
+      - heading "CONNECTED TO 100+ APPS" [level=2] [ref=e611]
+      - paragraph [ref=e612]: Bring your daily tools into one assistant
+      - generic [ref=e613]:
+        - img "Gmail" [ref=e615]
+        - img "Google Calendar" [ref=e617]
+        - img "Google Drive" [ref=e619]
+        - img "Figma" [ref=e621]
+        - img "Trello" [ref=e623]
+      - generic [ref=e624]:
+        - img "WhatsApp" [ref=e626]
+        - img "Telegram" [ref=e628]
+        - img "Slack" [ref=e630]
+        - img "GitHub" [ref=e632]
+        - img "Signal" [ref=e634]
+        - img "Discord" [ref=e636]
+    - generic [ref=e637]:
+      - heading "1000+ PERSONALIZED SKILLS" [level=2] [ref=e638]
+      - paragraph [ref=e639]: Core skills come pre-installed. Add more from the marketplace — and tune your assistant to work your way
+      - generic [ref=e640]:
+        - generic [ref=e641]:
+          - img [ref=e643]
+          - generic [ref=e646]:
+            - heading "Email Assistant" [level=3] [ref=e647]
+            - paragraph [ref=e648]: Clean up threads, draft replies, send follow-ups
+        - generic [ref=e649]:
+          - img [ref=e651]
+          - generic [ref=e654]:
+            - heading "Browser Autopilot" [level=3] [ref=e655]
+            - paragraph [ref=e656]: Fill forms, click through flows, collect info
+        - generic [ref=e657]:
+          - img [ref=e659]
+          - generic [ref=e661]:
+            - heading "File Organizer" [level=3] [ref=e662]
+            - paragraph [ref=e663]: Sort downloads, rename files, keep folders tidy
+        - generic [ref=e664]:
+          - img [ref=e666]
+          - generic [ref=e669]:
+            - heading "Web Monitor" [level=3] [ref=e670]
+            - paragraph [ref=e671]: Track pages, prices, and changes — get auto alerts
+        - generic [ref=e672]:
+          - img [ref=e674]
+          - generic [ref=e677]:
+            - heading "MCP Integrations" [level=3] [ref=e678]
+            - paragraph [ref=e679]: Connect to external tools and APIs via MCP servers
+        - generic [ref=e680]:
+          - img [ref=e682]
+          - generic [ref=e685]:
+            - heading "PDF & Docs Summarizer" [level=3] [ref=e686]
+            - paragraph [ref=e687]: Summarize long PDFs, docs, and threads into action items
+        - generic [ref=e688]:
+          - img [ref=e690]
+          - generic [ref=e694]:
+            - heading "GitHub Helper" [level=3] [ref=e695]
+            - paragraph [ref=e696]: Read PRs, summarize changes, draft release notes
+        - generic [ref=e697]:
+          - img [ref=e699]
+          - generic [ref=e703]:
+            - heading "More..." [level=3] [ref=e704]
+            - paragraph [ref=e705]: Hundreds more skills in the marketplace
+    - generic [ref=e707]:
+      - heading "FAQ" [level=2] [ref=e708]
+      - generic [ref=e709]:
+        - button "What is Hermes Agent?" [ref=e711]:
+          - generic [ref=e712]: What is Hermes Agent?
+          - img [ref=e713]
+        - button "What's the difference between your cloud and self-hosting?" [ref=e716]:
+          - generic [ref=e717]: What's the difference between your cloud and self-hosting?
+          - img [ref=e718]
+        - button "Which AI models does Hermes support?" [ref=e721]:
+          - generic [ref=e722]: Which AI models does Hermes support?
+          - img [ref=e723]
+        - button "Can I talk to Hermes from my phone?" [ref=e726]:
+          - generic [ref=e727]: Can I talk to Hermes from my phone?
+          - img [ref=e728]
+        - button "Is my data safe?" [ref=e731]:
+          - generic [ref=e732]: Is my data safe?
+          - img [ref=e733]
+        - button "How much does it cost?" [ref=e736]:
+          - generic [ref=e737]: How much does it cost?
+          - img [ref=e738]
+        - button "Do I need technical skills to set it up?" [ref=e741]:
+          - generic [ref=e742]: Do I need technical skills to set it up?
+          - img [ref=e743]
+    - link "Run myhermes.cloud" [ref=e747] [cursor=pointer]:
+      - /url: "#cloud"
+    - generic [ref=e749]:
+      - generic [ref=e750]:
+        - generic [ref=e751]: myhermes.cloud
+        - paragraph [ref=e752]: myhermes.cloud © 2026. We comply with GDPR, CCPA, etc.
+      - generic [ref=e753]:
+        - generic [ref=e754]:
+          - link "Discord" [ref=e755] [cursor=pointer]:
+            - /url: https://discord.gg/2TXafRV69m
+            - img [ref=e756]
+          - link "X" [ref=e758] [cursor=pointer]:
+            - /url: https://x.com/myhermes_cloud
+            - img [ref=e759]
+          - link "LinkedIn" [ref=e761] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/myhermes-cloud/
+            - img [ref=e762]
+          - link "GitHub" [ref=e764] [cursor=pointer]:
+            - /url: https://github.com/myhermes-cloud
+            - img [ref=e765]
+        - generic [ref=e767]:
+          - link "Blog" [ref=e768] [cursor=pointer]:
+            - /url: /blog
+          - link "Privacy Policy" [ref=e769] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Terms of Service" [ref=e770] [cursor=pointer]:
+            - /url: /terms-of-service
+          - link "support@myhermes.cloud" [ref=e771] [cursor=pointer]:
+            - /url: mailto:support@myhermes.cloud
+  - button "Open Next.js Dev Tools" [ref=e777] [cursor=pointer]:
+    - img [ref=e778]
