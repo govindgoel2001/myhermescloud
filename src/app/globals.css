@@ -48,73 +48,75 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* myhermes.cloud — light mode (day mode) */
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: oklch(0.95 0.02 80);        /* #F5EFE6 warm cream */
+  --foreground: oklch(0.18 0.025 65);       /* #2D2013 dark warm brown */
+  --card: oklch(0.91 0.02 80);              /* #EDE5D8 */
+  --card-foreground: oklch(0.18 0.025 65);
+  --popover: oklch(0.91 0.02 80);
+  --popover-foreground: oklch(0.18 0.025 65);
+  --primary: oklch(0.63 0.14 48);           /* #D4783A warm orange */
+  --primary-foreground: oklch(0.97 0.01 80);
+  --secondary: oklch(0.88 0.02 80);
+  --secondary-foreground: oklch(0.18 0.025 65);
+  --muted: oklch(0.88 0.02 80);
+  --muted-foreground: oklch(0.50 0.025 70);
+  --accent: oklch(0.63 0.14 48);
+  --accent-foreground: oklch(0.97 0.01 80);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --border: oklch(0.80 0.025 75);
+  --input: oklch(0.80 0.025 75);
+  --ring: oklch(0.63 0.14 48);
+  --radius: 0.75rem;
+  /* brand extras */
+  --brand-amber: #D4A574;
+  --brand-amber-border: #F0C896;
+  --brand-muted: #B3A692;
+  --brand-subtle-border: #3A322A;
+  --sidebar: oklch(0.91 0.02 80);
+  --sidebar-foreground: oklch(0.18 0.025 65);
+  --sidebar-primary: oklch(0.63 0.14 48);
+  --sidebar-primary-foreground: oklch(0.97 0.01 80);
+  --sidebar-accent: oklch(0.88 0.02 80);
+  --sidebar-accent-foreground: oklch(0.18 0.025 65);
+  --sidebar-border: oklch(0.80 0.025 75);
+  --sidebar-ring: oklch(0.63 0.14 48);
 }
 
+/* myhermes.cloud — dark mode (default) */
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: oklch(0.09 0.012 65);       /* #14110D deep warm brown */
+  --foreground: oklch(0.91 0.02 80);        /* #ECE4D7 warm off-white */
+  --card: oklch(0.12 0.012 65);             /* slightly lighter than bg */
+  --card-foreground: oklch(0.91 0.02 80);
+  --popover: oklch(0.12 0.012 65);
+  --popover-foreground: oklch(0.91 0.02 80);
+  --primary: oklch(0.72 0.11 65);           /* #D4A574 golden amber */
+  --primary-foreground: oklch(0.09 0.012 65);
+  --secondary: oklch(0.16 0.012 65);
+  --secondary-foreground: oklch(0.91 0.02 80);
+  --muted: oklch(0.20 0.015 65);
+  --muted-foreground: oklch(0.69 0.025 75); /* #B3A692 */
+  --accent: oklch(0.72 0.11 65);
+  --accent-foreground: oklch(0.09 0.012 65);
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --border: oklch(0.24 0.015 65);           /* #3A322A */
+  --input: oklch(0.24 0.015 65);
+  --ring: oklch(0.72 0.11 65);
+  /* brand extras */
+  --brand-amber: #D4A574;
+  --brand-amber-border: #F0C896;
+  --brand-muted: #B3A692;
+  --brand-subtle-border: #3A322A;
+  --sidebar: oklch(0.12 0.012 65);
+  --sidebar-foreground: oklch(0.91 0.02 80);
+  --sidebar-primary: oklch(0.72 0.11 65);
+  --sidebar-primary-foreground: oklch(0.09 0.012 65);
+  --sidebar-accent: oklch(0.20 0.015 65);
+  --sidebar-accent-foreground: oklch(0.91 0.02 80);
+  --sidebar-border: oklch(0.24 0.015 65);
+  --sidebar-ring: oklch(0.72 0.11 65);
 }
 
 @layer base {
@@ -127,4 +129,65 @@
   html {
     @apply font-sans;
   }
+}
+
+/* ── myhermes.cloud global utilities ── */
+
+/* Default to dark mode */
+html {
+  color-scheme: dark;
+}
+
+/* Gradient border utility (used on hero badge) */
+.gradient-border {
+  position: relative;
+  border-radius: 28px;
+}
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: radial-gradient(circle at 0% 0%, rgba(240,200,150,0.4), rgba(240,200,150,0) 50%),
+              radial-gradient(circle at 100% 100%, rgba(240,200,150,0.4), rgba(240,200,150,0) 50%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Card border glow variant */
+.card-border {
+  border: 1px solid var(--brand-subtle-border);
+}
+
+/* Slide-up animation for sections */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-up {
+  animation: slideUp 0.6s ease forwards;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+/* Scroll-driven fade-in via IntersectionObserver — applied via JS */
+.will-animate {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.will-animate.in-view {
+  opacity: 1;
+  transform: translateY(0);
 }
